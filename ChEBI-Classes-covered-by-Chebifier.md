@@ -1,4 +1,7 @@
-As of [version 1.3 (Sep 2026)](https://github.com/ChEB-AI/python-chebifier/releases/tag/v1.3.0), Chebifier covers 2,234 ChEBI classes.
+As of [version 1.3 (Sep 2026)](https://github.com/ChEB-AI/python-chebifier/releases/tag/v1.3.0), Chebifier covers 2,234 ChEBI classes. These are all classes that have at least 25 molecule-annotated subclasses in v252 of ChEBI, plus some additional classes for which a rule-based classifier exist.
+Classes that are not subclasses of [molecular entity](https://www.ebi.ac.uk/chebi/CHEBI:23367) are excluded.
+
+The full list of classes is available as a [csv file](https://github.com/user-attachments/files/31918953/class_subclass_stats_3star.csv) as well as below (ordered by number of 3-star subclasses):
 
 | ChEBI ID | Class name | 3-star subclasses | Total subclasses |
 |---|---|---|---|
